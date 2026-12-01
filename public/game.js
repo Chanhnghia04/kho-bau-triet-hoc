@@ -662,20 +662,37 @@ if (btnMissionCompletedClose) {
 
 let cachedQrCodeDataUrl = '';
 let cachedMobileUrl = '';
+let cachedIsOnlineMode = false;
 
-function setQrCodeData(dataUrl, mobileUrl, isOnlineMode = false) {
+function setQrCodeData(dataUrl, mobileUrl, isOnlineMode) {
   if (dataUrl) cachedQrCodeDataUrl = dataUrl;
   if (mobileUrl) cachedMobileUrl = mobileUrl;
+  if (typeof isOnlineMode === 'boolean') cachedIsOnlineMode = isOnlineMode;
+
+  const isPublicHttps = Boolean(
+    cachedMobileUrl &&
+    (cachedMobileUrl.startsWith('https://') ||
+      cachedMobileUrl.includes('onrender.com') ||
+      cachedMobileUrl.includes('trycloudflare.com'))
+  );
+  const effectiveOnline = Boolean(cachedIsOnlineMode || isPublicHttps);
+  cachedIsOnlineMode = effectiveOnline;
 
   const modeBadge = document.querySelector('#login-mobile-box .mobile-badge');
+  const loginDesc = document.querySelector('#login-mobile-box .mobile-desc');
   const modalGuide = document.querySelector('.player-qr-guide');
+  const modalLinkLabel = document.getElementById('player-qr-link-label') || document.querySelector('#player-qr-modal .link-label');
 
-  if (isOnlineMode || (cachedMobileUrl && cachedMobileUrl.includes('trycloudflare.com'))) {
+  if (effectiveOnline) {
     if (modeBadge) modeBadge.textContent = '🌐 CHƠI QUA 4G / ONLINE TOÀN CẦU';
+    if (loginDesc) loginDesc.innerHTML = `Dùng <strong>Camera</strong> hoặc <strong>Zalo</strong> quét mã QR (hỗ trợ <strong>4G, 5G</strong> hoặc mọi Wi-Fi):`;
     if (modalGuide) modalGuide.innerHTML = `Mở <strong>Camera</strong> hoặc <strong>Zalo</strong> quét mã QR (chơi từ xa qua <strong>4G, 5G</strong> hoặc <strong>mọi mạng Wi-Fi</strong>):`;
+    if (modalLinkLabel) modalLinkLabel.textContent = 'ĐƯỜNG DẪN TRỰC TIẾP (4G / ONLINE):';
   } else {
     if (modeBadge) modeBadge.textContent = '📱 CHƠI BẰNG ĐIỆN THOẠI (WI-FI)';
+    if (loginDesc) loginDesc.innerHTML = `Dùng <strong>Camera</strong> hoặc <strong>Zalo</strong> quét mã QR (chung Wi-Fi):`;
     if (modalGuide) modalGuide.innerHTML = `Mở <strong>Camera</strong> hoặc <strong>Zalo</strong> quét mã QR (điện thoại kết nối <strong>chung Wi-Fi</strong>):`;
+    if (modalLinkLabel) modalLinkLabel.textContent = 'ĐƯỜNG DẪN TRỰC TIẾP (CHUNG WI-FI):';
   }
 
   if (loginQrThumbImg && cachedQrCodeDataUrl) {
@@ -1056,10 +1073,31 @@ if (btnSaveWardrobe) {
 }
 
 // Setup Player & Socket
+const nameErrorMsg = document.getElementById('name-error-msg');
+
+if (playerNameInput) {
+  playerNameInput.addEventListener('input', () => {
+    if (nameErrorMsg) nameErrorMsg.style.display = 'none';
+    playerNameInput.style.borderColor = '';
+  });
+  playerNameInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      btnStartGame.click();
+    }
+  });
+}
+
 btnStartGame.addEventListener('click', () => {
+  const name = playerNameInput.value.trim();
+  if (!name) {
+    if (nameErrorMsg) nameErrorMsg.style.display = 'block';
+    playerNameInput.style.borderColor = '#ef4444';
+    playerNameInput.focus();
+    return;
+  }
+
   sound.init();
   sound.startBGM();
-  const name = playerNameInput.value.trim() || 'Explorer';
   
   // Use sessionStorage so multiple tabs in the same browser are distinct players!
   localStorage.removeItem('philo_player_id');
@@ -1272,7 +1310,7 @@ function connectSocket() {
   });
 
   // ==========================================
-  // AFK / INACTIVITY COUNTDOWN (1 MINUTE)
+  // AFK / INACTIVITY COUNTDOWN (30 SECONDS)
   // ==========================================
   state.socket.on('afk_timer_tick', (data) => {
     if (!hudAfkBadge || !hudAfkText) return;
@@ -1910,7 +1948,7 @@ function openPlayerQrModal() {
         if (modalQrLoading) modalQrLoading.textContent = 'Lỗi nạp mã QR. Vui lòng thử lại!';
       });
   } else {
-    setQrCodeData(cachedQrCodeDataUrl, cachedMobileUrl);
+    setQrCodeData(cachedQrCodeDataUrl, cachedMobileUrl, cachedIsOnlineMode);
   }
 }
 

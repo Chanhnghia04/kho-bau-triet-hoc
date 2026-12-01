@@ -78,6 +78,7 @@ function getNetworkPayload() {
       lanUrl: publicUrl,
       onlineUrl: publicUrl,
       isOnlineMode: true,
+      isCloudHosted: true,
       mobileUrl: publicUrl,
       activeUrl: publicUrl,
       adminUrl: `${publicUrl}/admin`,
@@ -100,6 +101,7 @@ function getNetworkPayload() {
     lanUrl: `http://${LOCAL_IP}:${PORT}`,
     onlineUrl: tState.url,
     isOnlineMode: isOnline,
+    isCloudHosted: false,
     mobileUrl: activeUrl,
     activeUrl: activeUrl,
     adminUrl: `${activeUrl}/admin`,
@@ -185,6 +187,11 @@ app.get('/api/qr', (req, res) => {
 
 // Toggle Cloudflare Tunnel for Remote / 4G play
 app.post('/api/tunnel/toggle', async (req, res) => {
+  if (isRenderCloud || RENDER_EXTERNAL_URL) {
+    const payload = getNetworkPayload();
+    io.emit('network_mode_changed', payload);
+    return res.json(payload);
+  }
   const tState = tunnel.getTunnelState();
   if (tState.active) {
     tunnel.stopTunnel();
@@ -312,6 +319,7 @@ function startMatchTimer(durationSeconds) {
   }
 
   // Reset scores & chest attempts, and scatter all players across the map
+  clearAllPlayerActivity();
   db.resetAllScores();
   for (const pid in onlinePlayers) {
     onlinePlayers[pid].score = 0;
@@ -324,6 +332,9 @@ function startMatchTimer(durationSeconds) {
     onlinePlayers[pid].treasureAttempts = {};
     onlinePlayers[pid].lastCard = null;
     onlinePlayers[pid].hasCompletedAllTreasures = false;
+    onlinePlayers[pid].lastActiveTime = Date.now();
+    onlinePlayers[pid].afkWarningSent = false;
+    onlinePlayers[pid].isInteractingWithChest = false;
 
     // Scatter player to random spawn across the whole 3600x2700 map
     const spawn = getRandomSpawnPosition();
@@ -433,22 +444,57 @@ function endMatchTimer() {
 }
 
 // ==========================================
-// 1-MINUTE AFK / INACTIVITY SCORE RESET SYSTEM
+// 30-SECOND AFK / INACTIVITY SCORE RESET SYSTEM (ONLINE + OFFLINE)
 // ==========================================
-const AFK_LIMIT_SECONDS = 60; // 60 seconds (1 minute)
+const AFK_LIMIT_SECONDS = 30; // 30 seconds
+const AFK_WARNING_SECONDS = 10; // Warning when <= 10s left
+const playerLastActiveTime = {}; // playerId -> timestamp (persists across disconnect during running match)
+
+function hasPlayerCompletedAllTreasures(p) {
+  if (!p) return false;
+  if (p.hasCompletedAllTreasures) return true;
+  const totalTreasuresCount = (db.data.treasures && db.data.treasures.length) ? db.data.treasures.length : 30;
+  const completedCount = Array.isArray(p.completedTreasures) ? p.completedTreasures.length : 0;
+  const failedCount = Array.isArray(p.failedTreasures) ? p.failedTreasures.length : 0;
+  return (Number(p.treasuresFound) >= totalTreasuresCount) || ((completedCount + failedCount) >= totalTreasuresCount);
+}
+
+function touchPlayerActivity(playerId, time = Date.now()) {
+  if (!playerId) return;
+  playerLastActiveTime[playerId] = time;
+  if (onlinePlayers[playerId]) {
+    onlinePlayers[playerId].lastActiveTime = time;
+    onlinePlayers[playerId].afkWarningSent = false;
+  }
+}
+
+function clearAllPlayerActivity() {
+  for (const pid in playerLastActiveTime) {
+    delete playerLastActiveTime[pid];
+  }
+}
 
 function resetPlayerScoreForInactivity(p, reason) {
   const prevScore = p.score || 0;
   if (prevScore <= 0) return;
 
+  const now = Date.now();
   p.score = 0;
-  p.lastActiveTime = Date.now();
+  p.lastActiveTime = now;
   p.afkWarningSent = false;
   p.isInteractingWithChest = false;
+  delete playerLastActiveTime[p.id];
 
-  db.upsertPlayer(p.id, { score: 0 });
+  if (onlinePlayers[p.id]) {
+    onlinePlayers[p.id].score = 0;
+    onlinePlayers[p.id].lastActiveTime = now;
+    onlinePlayers[p.id].afkWarningSent = false;
+    onlinePlayers[p.id].isInteractingWithChest = false;
+  }
 
-  const targetSocket = io.sockets.sockets.get(p.socketId);
+  const updatedRecord = db.upsertPlayer(p.id, { score: 0 });
+
+  const targetSocket = p.socketId ? io.sockets.sockets.get(p.socketId) : null;
   if (targetSocket) {
     targetSocket.emit('player_afk_reset', {
       prevScore,
@@ -460,7 +506,7 @@ function resetPlayerScoreForInactivity(p, reason) {
   io.to('players_room').emit('player_score_updated', {
     playerId: p.id,
     playerName: p.name,
-    cardName: 'Phạt không mở rương quá 1p',
+    cardName: 'Phạt không mở rương quá 30s',
     prevScore,
     newScore: 0
   });
@@ -478,47 +524,50 @@ function resetPlayerScoreForInactivity(p, reason) {
     cardName: 'Phạt AFK',
     prevScore,
     newScore: 0,
-    updatedPlayer: p
+    updatedPlayer: onlinePlayers[p.id] || { ...updatedRecord, isOnline: false }
   });
   console.log(`[AFK RESET] ${p.name} score reset from ${prevScore} to 0 due to: ${reason}`);
 }
 
 setInterval(() => {
-  if (matchState.status === 'ended') return;
+  if (matchState.status !== 'running') return;
 
   const now = Date.now();
+
+  // 1. Check ONLINE players
   for (const pid in onlinePlayers) {
     const p = onlinePlayers[pid];
     if (!p) continue;
 
     // Only apply if score > 0 and hasn't finished all treasures
-    if ((p.score || 0) <= 0 || p.hasCompletedAllTreasures) {
+    if ((p.score || 0) <= 0 || hasPlayerCompletedAllTreasures(p)) {
+      delete playerLastActiveTime[pid];
       continue;
     }
 
-    if (!p.lastActiveTime) {
-      p.lastActiveTime = now;
-      continue;
+    if (!playerLastActiveTime[pid]) {
+      playerLastActiveTime[pid] = p.lastActiveTime || now;
     }
+    p.lastActiveTime = playerLastActiveTime[pid];
 
     const elapsed = Math.floor((now - p.lastActiveTime) / 1000);
     const remaining = Math.max(0, AFK_LIMIT_SECONDS - elapsed);
 
-    const targetSocket = io.sockets.sockets.get(p.socketId);
+    const targetSocket = p.socketId ? io.sockets.sockets.get(p.socketId) : null;
 
     if (p.isInteractingWithChest) {
       if (elapsed >= AFK_LIMIT_SECONDS) {
-        resetPlayerScoreForInactivity(p, 'quá 1 phút không hoàn thành câu hỏi ở rương');
+        resetPlayerScoreForInactivity(p, 'quá 30 giây không hoàn thành câu hỏi ở rương');
       }
     } else {
       if (targetSocket) {
         targetSocket.emit('afk_timer_tick', {
           active: true,
           remainingSeconds: remaining,
-          isWarning: remaining <= 20
+          isWarning: remaining <= AFK_WARNING_SECONDS
         });
 
-        if (remaining <= 20 && remaining > 0 && !p.afkWarningSent) {
+        if (remaining <= AFK_WARNING_SECONDS && remaining > 0 && !p.afkWarningSent) {
           p.afkWarningSent = true;
           targetSocket.emit('afk_warning', {
             remainingSeconds: remaining,
@@ -528,8 +577,33 @@ setInterval(() => {
       }
 
       if (elapsed >= AFK_LIMIT_SECONDS) {
-        resetPlayerScoreForInactivity(p, 'không di chuyển đến rương tiếp theo trong 1 phút');
+        resetPlayerScoreForInactivity(p, 'không di chuyển đến rương tiếp theo trong 30 giây');
       }
+    }
+  }
+
+  // 2. Check OFFLINE / DISCONNECTED players (prevents closing tab to freeze high score)
+  const allDbPlayers = db.getAllPlayers();
+  for (let i = 0; i < allDbPlayers.length; i++) {
+    const dbPlayer = allDbPlayers[i];
+    if (!dbPlayer || onlinePlayers[dbPlayer.id]) continue;
+
+    if ((dbPlayer.score || 0) <= 0 || hasPlayerCompletedAllTreasures(dbPlayer)) {
+      delete playerLastActiveTime[dbPlayer.id];
+      continue;
+    }
+
+    if (!playerLastActiveTime[dbPlayer.id]) {
+      playerLastActiveTime[dbPlayer.id] = now;
+      continue;
+    }
+
+    const elapsed = Math.floor((now - playerLastActiveTime[dbPlayer.id]) / 1000);
+    if (elapsed >= AFK_LIMIT_SECONDS) {
+      resetPlayerScoreForInactivity(
+        { ...dbPlayer, isOnline: false, socketId: null },
+        'thoát game / mất kết nối quá 30 giây khi chưa hoàn thành 30/30 rương'
+      );
     }
   }
 }, 1000);
@@ -605,6 +679,20 @@ io.on('connection', (socket) => {
       region: spawn.region
     });
 
+    const completedList = (playerRecord && playerRecord.completedTreasures) || [];
+    const failedList = (playerRecord && playerRecord.failedTreasures) || [];
+    const attemptsMap = (playerRecord && playerRecord.treasureAttempts) || {};
+
+    const totalTreasuresCount = (db.data.treasures && db.data.treasures.length) ? db.data.treasures.length : 30;
+    const isCompletedAll = (Number(playerRecord.treasuresFound) >= totalTreasuresCount) || 
+                           ((completedList.length + failedList.length) >= totalTreasuresCount);
+
+    // Preserve AFK timestamp if player reconnected mid-match with score > 0 and hasn't finished 30/30
+    const preservedLastActive = (matchState.status === 'running' && (playerRecord.score || 0) > 0 && !isCompletedAll && playerLastActiveTime[playerId])
+      ? playerLastActiveTime[playerId]
+      : Date.now();
+    playerLastActiveTime[playerId] = preservedLastActive;
+
     activeSockets[socket.id] = playerId;
     onlinePlayers[playerId] = {
       ...playerRecord,
@@ -613,16 +701,13 @@ io.on('connection', (socket) => {
       facing: 'right',
       moving: false,
       isOnline: true,
-      lastActiveTime: Date.now(),
+      hasCompletedAllTreasures: isCompletedAll,
+      lastActiveTime: preservedLastActive,
       isInteractingWithChest: false,
       afkWarningSent: false
     };
 
     socket.join('players_room');
-
-    const completedList = (playerRecord && playerRecord.completedTreasures) || [];
-    const failedList = (playerRecord && playerRecord.failedTreasures) || [];
-    const attemptsMap = (playerRecord && playerRecord.treasureAttempts) || {};
 
     const treasures = db.getTreasures().map(t => ({
       ...t,
@@ -630,10 +715,6 @@ io.on('connection', (socket) => {
       failed: failedList.includes(t.id),
       attempts: attemptsMap[t.id] || 0
     }));
-
-    const totalTreasuresCount = (db.data.treasures && db.data.treasures.length) ? db.data.treasures.length : 30;
-    const isCompletedAll = (Number(onlinePlayers[playerId].treasuresFound) >= totalTreasuresCount) || 
-                           ((completedList.length + failedList.length) >= totalTreasuresCount);
 
     socket.emit('init_game', {
       self: onlinePlayers[playerId],
@@ -791,8 +872,7 @@ io.on('connection', (socket) => {
     io.to('admin_room').emit('admin_event', evt);
 
     p.isInteractingWithChest = true;
-    p.lastActiveTime = Date.now();
-    p.afkWarningSent = false;
+    touchPlayerActivity(playerId);
 
     socket.emit('treasure_question', {
       treasureId: treasure.id,
@@ -928,8 +1008,7 @@ io.on('connection', (socket) => {
       if (currentAttempts >= 2) {
         // Locked after 2 failed attempts!
         p.isInteractingWithChest = false;
-        p.lastActiveTime = Date.now();
-        p.afkWarningSent = false;
+        touchPlayerActivity(playerId);
         if (!p.failedTreasures) p.failedTreasures = [];
         if (!p.failedTreasures.includes(treasureId)) {
           p.failedTreasures.push(treasureId);
@@ -1082,8 +1161,7 @@ io.on('connection', (socket) => {
     p.score = newScore;
     p.lastCard = card.name;
     p.isInteractingWithChest = false;
-    p.lastActiveTime = Date.now();
-    p.afkWarningSent = false;
+    touchPlayerActivity(playerId);
 
     db.upsertPlayer(playerId, {
       score: newScore,
@@ -1178,6 +1256,10 @@ io.on('connection', (socket) => {
 
   // Admin Toggle Cloudflare Tunnel (Remote / 4G Play)
   socket.on('admin_toggle_tunnel', async () => {
+    if (isRenderCloud || RENDER_EXTERNAL_URL) {
+      socket.emit('network_mode_changed', getNetworkPayload());
+      return;
+    }
     const tState = tunnel.getTunnelState();
     if (tState.active) {
       tunnel.stopTunnel();
@@ -1207,6 +1289,7 @@ io.on('connection', (socket) => {
 
   // Admin Reset Scores
   socket.on('admin_action_reset_scores', () => {
+    clearAllPlayerActivity();
     db.resetAllScores();
     for (const pid in onlinePlayers) {
       onlinePlayers[pid].score = 0;
@@ -1235,6 +1318,7 @@ io.on('connection', (socket) => {
 
   // Admin Wipe All Players & History
   socket.on('admin_action_wipe_all', () => {
+    clearAllPlayerActivity();
     db.wipeAllData();
     for (const pid in onlinePlayers) {
       onlinePlayers[pid].score = 0;
@@ -1313,6 +1397,12 @@ io.on('connection', (socket) => {
       const p = onlinePlayers[playerId];
       if (p.socketId === socket.id) {
         const pName = p.name;
+        if (matchState.status === 'running' && (p.score || 0) > 0 && !hasPlayerCompletedAllTreasures(p)) {
+          playerLastActiveTime[playerId] = p.lastActiveTime || playerLastActiveTime[playerId] || Date.now();
+          console.log(`[AFK TRACK] ${pName} (${playerId}) disconnected with ${p.score} pts — continuing 30s AFK countdown.`);
+        } else {
+          delete playerLastActiveTime[playerId];
+        }
         delete onlinePlayers[playerId];
 
         db.upsertPlayer(playerId, { x: p.x, y: p.y, region: p.region });

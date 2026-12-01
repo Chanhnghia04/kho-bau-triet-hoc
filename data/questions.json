@@ -1,579 +1,523 @@
 [
   {
     "id": "q1",
-    "theme": "Phần 1: Khái niệm & Bản chất KTTT",
-    "title": "Khái niệm Kinh tế thị trường",
-    "scenario": "Khái niệm kinh tế thị trường được hiểu là:",
+    "theme": "Phần 1: Biến đổi cơ cấu xã hội - giai cấp",
+    "title": "Đặc điểm biến đổi cơ cấu xã hội - giai cấp",
+    "scenario": "Trong thời kỳ quá độ lên CNXH ở Việt Nam, sự biến đổi cơ cấu xã hội - giai cấp có đặc điểm gì?",
     "options": [
-      "Nền kinh tế tự cấp tự túc ở trình độ sơ khai",
-      "Nền kinh tế hàng hóa phát triển ở trình độ cao",
-      "Nền kinh tế chỉ vận hành dựa trên mệnh lệnh của Nhà nước",
-      "Nền kinh tế đóng cửa không có quan hệ trao đổi với bên ngoài"
+      "Chỉ mang tính đặc thù của Việt Nam",
+      "Chỉ tuân theo quy luật phổ biến",
+      "Vừa đảm bảo tính quy luật phổ biến, vừa mang tính đặc thù của xã hội Việt Nam",
+      "Không theo quy luật nào"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "keywords": [
-      "kinh tế hàng hóa",
-      "trình độ cao",
-      "B"
+      "quy luật phổ biến",
+      "tính đặc thù"
     ],
-    "explanation": "Kinh tế thị trường là nền kinh tế hàng hóa phát triển ở trình độ cao, nơi sản xuất, trao đổi và tiêu dùng đều thông qua thị trường."
+    "explanation": "Trong thời kỳ quá độ lên CNXH ở Việt Nam, sự biến đổi cơ cấu xã hội - giai cấp vừa đảm bảo tính quy luật phổ biến, vừa mang tính đặc thù của xã hội Việt Nam."
   },
   {
     "id": "q2",
-    "theme": "Phần 1: Khái niệm & Bản chất KTTT",
-    "title": "Các quy luật kinh tế khách quan",
-    "scenario": "Trong nền kinh tế thị trường, hoạt động sản xuất, trao đổi và tiêu dùng chịu tác động của các quy luật kinh tế khách quan nào?",
+    "theme": "Phần 1: Biến đổi cơ cấu xã hội - giai cấp",
+    "title": "Nhân tố chi phối sự biến đổi cơ cấu xã hội",
+    "scenario": "Theo giáo trình, sự biến đổi của cơ cấu xã hội - giai cấp bị chi phối bởi những biến đổi trong:",
     "options": [
-      "Quy luật giá trị, quy luật cung – cầu và quy luật cạnh tranh",
-      "Quy luật phân phối theo nhu cầu và quy luật tập trung hóa",
-      "Quy luật kế hoạch hóa và quy luật chỉ tiêu pháp lệnh",
-      "Quy luật độc quyền tuyệt đối và quy luật giá cả cố định"
+      "Cơ cấu dân số",
+      "Cơ cấu kinh tế",
+      "Cơ cấu tôn giáo",
+      "Cơ cấu dân tộc"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "keywords": [
-      "quy luật giá trị",
-      "cung – cầu",
-      "cạnh tranh",
-      "A"
+      "cơ cấu kinh tế"
     ],
-    "explanation": "Kinh tế thị trường chịu sự chi phối tất yếu của các quy luật thị trường khách quan như quy luật giá trị, cung – cầu và cạnh tranh."
+    "explanation": "Sự biến đổi của cơ cấu xã hội - giai cấp mang tính tất yếu và bị chi phối trực tiếp bởi những biến đổi trong cơ cấu kinh tế."
   },
   {
     "id": "q3",
-    "theme": "Phần 1: Khái niệm & Bản chất KTTT",
-    "title": "Cơ chế hình thành giá cả",
-    "scenario": "Trong nền kinh tế thị trường thuần túy, giá cả được hình thành chủ yếu thông qua yếu tố nào?",
+    "theme": "Phần 1: Biến đổi cơ cấu xã hội - giai cấp",
+    "title": "Bước ngoặt chuyển sang kinh tế thị trường",
+    "scenario": "Từ Đại hội nào của Đảng, Việt Nam chuyển mạnh sang cơ chế thị trường, xây dựng nền kinh tế nhiều thành phần định hướng XHCN?",
     "options": [
-      "Quyết định áp đặt cố định từ cơ quan quản lý",
-      "Sự thỏa thuận ngầm giữa các nhóm độc quyền",
-      "Quan hệ thị trường",
-      "Kế hoạch định trước của các tổ chức xã hội"
+      "Đại hội IV (1976)",
+      "Đại hội V (1982)",
+      "Đại hội VI (1986)",
+      "Đại hội VII (1991)"
     ],
     "correctIndex": 2,
     "keywords": [
-      "quan hệ thị trường",
-      "C"
+      "đại hội vi",
+      "1986"
     ],
-    "explanation": "Trong nền kinh tế thị trường thuần túy, giá cả được hình thành chủ yếu thông qua quan hệ thị trường."
+    "explanation": "Từ Đại hội VI (1986), Đảng ta khởi xướng công cuộc Đổi mới, chuyển mạnh sang cơ chế thị trường và xây dựng nền kinh tế nhiều thành phần định hướng XHCN."
   },
   {
     "id": "q4",
-    "theme": "Phần 1: Khái niệm & Bản chất KTTT",
-    "title": "Động lực nâng cao năng suất",
-    "scenario": "Yếu tố nào trong nền kinh tế thị trường đóng vai trò tạo động lực nâng cao năng suất và chất lượng sản phẩm?",
+    "theme": "Phần 1: Biến đổi cơ cấu xã hội - giai cấp",
+    "title": "Cơ cấu xã hội thời kỳ trước đổi mới",
+    "scenario": "Thời kỳ trước đổi mới, cơ cấu xã hội ở Việt Nam gồm những thành phần chủ yếu nào?",
     "options": [
-      "Độc quyền nhà nước",
-      "Bao cấp xã hội",
-      "Cạnh tranh",
-      "Trợ cấp tài chính"
+      "Công nhân, nông dân, doanh nhân",
+      "Công nhân, nông dân, đội ngũ trí thức",
+      "Nông dân, trí thức, tiểu thương",
+      "Công nhân, doanh nhân, trí thức"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "keywords": [
-      "cạnh tranh",
-      "C"
+      "công nhân, nông dân, đội ngũ trí thức"
     ],
-    "explanation": "Cạnh tranh lành mạnh là động lực thúc đẩy cải tiến công nghệ, nâng cao năng suất và chất lượng sản phẩm."
+    "explanation": "Thời kỳ trước đổi mới, với nền kinh tế kế hoạch hóa tập trung, cơ cấu xã hội ở Việt Nam chủ yếu gồm giai cấp công nhân, giai cấp nông dân và đội ngũ trí thức."
   },
   {
     "id": "q5",
-    "theme": "Phần 1: Khái niệm & Bản chất KTTT",
-    "title": "Nguồn gốc của kinh tế thị trường",
-    "scenario": "Quan điểm nào sau đây là đúng đắn về nguồn gốc của kinh tế thị trường?",
+    "theme": "Phần 1: Biến đổi cơ cấu xã hội - giai cấp",
+    "title": "Đặc điểm thứ hai của cơ cấu xã hội - giai cấp",
+    "scenario": "Đặc điểm thứ hai của cơ cấu xã hội - giai cấp ở Việt Nam trong thời kỳ quá độ là gì?",
     "options": [
-      "Kinh tế thị trường là sản phẩm riêng có của chủ nghĩa tư bản",
-      "Kinh tế thị trường là thành tựu phát triển chung của nền sản xuất hàng hóa",
-      "Kinh tế thị trường chỉ xuất hiện trong thời kỳ quá độ lên chủ nghĩa xã hội",
-      "Kinh tế thị trường do Nhà nước chủ quan tạo ra theo ý muốn"
+      "Các giai cấp, tầng lớp dần mất đi",
+      "Vị trí, vai trò của các giai cấp, tầng lớp xã hội ngày càng được khẳng định",
+      "Chỉ còn lại giai cấp công nhân",
+      "Cơ cấu xã hội ngày càng đơn giản"
     ],
     "correctIndex": 1,
     "keywords": [
-      "thành tựu phát triển chung",
-      "nền sản xuất hàng hóa",
-      "B"
+      "vị trí, vai trò",
+      "ngày càng được khẳng định"
     ],
-    "explanation": "Kinh tế thị trường là thành tựu phát triển chung của nền sản xuất hàng hóa của nhân loại, không phải sản phẩm riêng có của CNTB."
+    "explanation": "Đặc điểm thứ hai là trong sự biến đổi của cơ cấu xã hội - giai cấp, vị trí và vai trò của các giai cấp, tầng lớp xã hội ngày càng được khẳng định rõ nét."
   },
   {
     "id": "q6",
-    "theme": "Phần 1: Khái niệm & Bản chất KTTT",
-    "title": "Chủ thể điều tiết KTTT định hướng XHCN",
-    "scenario": "Theo định nghĩa trong giáo trình, nền kinh tế thị trường định hướng XHCN ở Việt Nam có sự điều tiết của chủ thể nào?",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Số lượng giai cấp, tầng lớp cơ bản",
+    "scenario": "Có bao nhiêu giai cấp, tầng lớp cơ bản trong thời kỳ quá độ lên CNXH ở Việt Nam?",
     "options": [
-      "Do các tập đoàn tư nhân đa quốc gia điều tiết hoàn toàn",
-      "Có sự điều tiết của thị trường tự do tuyệt đối",
-      "Có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo",
-      "Không cần bất kỳ sự can thiệp hay điều tiết nào"
+      "3",
+      "4",
+      "5",
+      "6"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "keywords": [
-      "Nhà nước",
-      "Đảng Cộng sản Việt Nam",
-      "C"
+      "6 giai cấp",
+      "sáu"
     ],
-    "explanation": "KTTT định hướng XHCN vận hành theo các quy luật thị trường có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo."
+    "explanation": "Trong thời kỳ quá độ lên CNXH ở Việt Nam (theo giáo trình/hệ thống bài giảng 6 lực lượng), cơ cấu xã hội - giai cấp gồm 6 lực lượng cơ bản: giai cấp công nhân, giai cấp nông dân, đội ngũ trí thức, đội ngũ doanh nhân, phụ nữ và đội ngũ thanh niên."
   },
   {
     "id": "q7",
-    "theme": "Phần 2: Tính tất yếu khách quan",
-    "title": "Số lượng lý do tính tất yếu",
-    "scenario": "Theo giáo trình, có mấy lý do cơ bản khẳng định tính tất yếu khách quan của việc phát triển kinh tế thị trường định hướng XHCN ở Việt Nam?",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Giai cấp lãnh đạo cách mạng",
+    "scenario": "Giai cấp nào là giai cấp lãnh đạo cách mạng thông qua đội tiền phong là Đảng Cộng sản Việt Nam?",
     "options": [
-      "2 lý do",
-      "3 lý do",
-      "4 lý do",
-      "5 lý do"
+      "Giai cấp nông dân",
+      "Đội ngũ trí thức",
+      "Giai cấp công nhân",
+      "Đội ngũ doanh nhân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "keywords": [
-      "3 lý do",
-      "B"
+      "giai cấp công nhân"
     ],
-    "explanation": "Giáo trình khẳng định có 3 lý do cơ bản về tính tất yếu khách quan của việc phát triển KTTT định hướng XHCN ở Việt Nam."
+    "explanation": "Giai cấp công nhân Việt Nam là giai cấp lãnh đạo cách mạng thông qua đội tiền phong là Đảng Cộng sản Việt Nam."
   },
   {
     "id": "q8",
-    "theme": "Phần 2: Tính tất yếu khách quan",
-    "title": "Lý do thứ nhất: Xu thế khách quan",
-    "scenario": "Lý do thứ nhất khẳng định tính tất yếu khách quan của mô hình kinh tế thị trường định hướng XHCN ở Việt Nam là gì?",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Đại diện của giai cấp công nhân Việt Nam",
+    "scenario": "Giai cấp công nhân Việt Nam đại diện cho:",
     "options": [
-      "Nhằm xóa bỏ hoàn toàn khu vực kinh tế nhà nước",
-      "Để đưa nền kinh tế đi theo mô hình tư bản chủ nghĩa cổ điển",
-      "Phù hợp với xu hướng phát triển khách quan của Việt Nam trong bối cảnh thế giới hiện nay",
-      "Do sự áp đặt bắt buộc từ các tổ chức quốc tế"
+      "Phương thức sản xuất tiên tiến",
+      "Nền sản xuất nhỏ",
+      "Phương thức sản xuất tự cấp tự túc",
+      "Kinh tế hộ gia đình"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "keywords": [
-      "xu hướng phát triển khách quan",
-      "C"
+      "phương thức sản xuất tiên tiến"
     ],
-    "explanation": "Lý do thứ nhất: Phát triển KTTT định hướng XHCN là phù hợp với xu hướng phát triển khách quan của Việt Nam trong bối cảnh thế giới hiện nay."
+    "explanation": "Giai cấp công nhân Việt Nam đại diện cho phương thức sản xuất tiên tiến, giữ vị trí tiên phong trong sự nghiệp xây dựng chủ nghĩa xã hội."
   },
   {
     "id": "q9",
-    "theme": "Phần 2: Tính tất yếu khách quan",
-    "title": "Điều kiện tồn tại của kinh tế thị trường",
-    "scenario": "Đâu là những điều kiện khách quan cho sự tồn tại và phát triển của kinh tế thị trường ở Việt Nam?",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Lực lượng nòng cốt trong khối liên minh",
+    "scenario": "Trong liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức, lực lượng nòng cốt là:",
     "options": [
-      "Nền sản xuất tự nhiên chiếm ưu thế và không có trao đổi",
-      "Phân công lao động xã hội, nhiều hình thức sở hữu và nhu cầu trao đổi giữa các chủ thể",
-      "Chỉ có duy nhất một hình thức sở hữu toàn dân",
-      "Triệt tiêu hoàn toàn sự cạnh tranh giữa các thành phần kinh tế"
+      "Giai cấp nông dân",
+      "Đội ngũ trí thức",
+      "Đội ngũ doanh nhân",
+      "Giai cấp công nhân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "keywords": [
-      "phân công lao động",
-      "nhiều hình thức sở hữu",
-      "B"
+      "giai cấp công nhân"
     ],
-    "explanation": "KTTT tồn tại do các điều kiện: phân công lao động xã hội, đa dạng hình thức sở hữu và sự độc lập tương đối về kinh tế giữa các chủ thể."
+    "explanation": "Giai cấp công nhân là lực lượng đi đầu trong CNH, HĐH và là lực lượng nòng cốt trong liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức."
   },
   {
     "id": "q10",
-    "theme": "Phần 2: Tính tất yếu khách quan",
-    "title": "Cơ chế kinh tế trước Đổi mới",
-    "scenario": "Trước thời kỳ Đổi mới (1986), nền kinh tế Việt Nam vận hành chủ yếu theo cơ chế nào?",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Xu hướng phát triển của giai cấp công nhân",
+    "scenario": "Theo giáo trình, bộ phận nào trong giai cấp công nhân sẽ ngày càng lớn mạnh?",
     "options": [
-      "Cơ chế thị trường tự do cạnh tranh",
-      "Cơ chế kế hoạch hóa tập trung, quan liêu, bao cấp",
-      "Cơ chế kinh tế hỗn hợp hiện đại",
-      "Cơ chế kinh tế thị trường xã hội kiểu Bắc Âu"
+      "Công nhân thủ công",
+      "\"Công nhân hiện đại\", \"công nhân tri thức\"",
+      "Công nhân thời vụ",
+      "Công nhân làm thuê ở nông thôn"
     ],
     "correctIndex": 1,
     "keywords": [
-      "kế hoạch hóa tập trung",
-      "quan liêu bao cấp",
-      "B"
+      "công nhân hiện đại",
+      "công nhân tri thức"
     ],
-    "explanation": "Trước Đổi mới 1986, nước ta áp dụng cơ chế kế hoạch hóa tập trung, quan liêu, bao cấp dẫn đến trì trệ và khủng hoảng kinh tế - xã hội."
+    "explanation": "Trong quá trình CNH, HĐH và phát triển kinh tế tri thức, bộ phận \"công nhân hiện đại\", \"công nhân tri thức\" ngày càng lớn mạnh cả về số lượng và chất lượng."
   },
   {
     "id": "q11",
-    "theme": "Phần 2: Tính tất yếu khách quan",
-    "title": "Lý do thứ hai: Ưu thế của thị trường",
-    "scenario": "Lý do thứ hai khẳng định tính tất yếu phát triển kinh tế thị trường định hướng XHCN ở Việt Nam xuất phát từ:",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Vị trí chiến lược của giai cấp nông dân",
+    "scenario": "Giai cấp nông dân có vị trí chiến lược trong sự nghiệp nào?",
     "options": [
-      "Những ưu thế thúc đẩy phát triển to lớn của kinh tế thị trường đối với Việt Nam",
-      "Sự suy tàn của tất cả các hình thức quản lý nhà nước",
-      "Nhu cầu duy trì sự bao cấp của ngân sách nhà nước",
-      "Việc thị trường tự động giải quyết được triệt để phân hóa giàu nghèo"
+      "Công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn",
+      "Phát triển công nghiệp nặng",
+      "Phát triển thương mại quốc tế",
+      "Xây dựng đô thị lớn"
     ],
     "correctIndex": 0,
     "keywords": [
-      "ưu thế thúc đẩy phát triển",
-      "A"
+      "nông nghiệp, nông thôn"
     ],
-    "explanation": "Lý do thứ hai: Kinh tế thị trường có những ưu thế to lớn trong việc kích thích sản xuất, đổi mới công nghệ và phân bổ nguồn lực."
+    "explanation": "Giai cấp nông dân cùng với nông nghiệp, nông thôn có vị trí chiến lược trong sự nghiệp công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn gắn với xây dựng nông thôn mới."
   },
   {
     "id": "q12",
-    "theme": "Phần 2: Tính tất yếu khách quan",
-    "title": "Lý do thứ ba: Nguyện vọng của nhân dân",
-    "scenario": "Lý do thứ ba về tính tất yếu khách quan của mô hình xuất phát từ:",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Xu hướng biến đổi của giai cấp nông dân",
+    "scenario": "Theo giáo trình, trong thời kỳ quá độ, giai cấp nông dân có xu hướng:",
     "options": [
-      "Nguyện vọng của nhân dân về một xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
-      "Yêu cầu thả nổi giá cả theo ý muốn của các nhà sản xuất",
-      "Mong muốn tối đa hóa lợi nhuận cho khu vực tư nhân",
-      "Mục đích tách rời phát triển kinh tế khỏi các chính sách xã hội"
+      "Tăng nhanh về số lượng và tỷ lệ",
+      "Giữ nguyên về số lượng",
+      "Giảm dần về số lượng và tỷ lệ trong cơ cấu xã hội - giai cấp",
+      "Biến mất hoàn toàn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "keywords": [
-      "dân giàu",
-      "nước mạnh",
-      "dân chủ",
-      "công bằng",
-      "văn minh",
-      "A"
+      "giảm dần về số lượng và tỷ lệ"
     ],
-    "explanation": "Lý do thứ ba: Phù hợp với nguyện vọng của nhân dân ta về một xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+    "explanation": "Trong thời kỳ quá độ, gắn với CNH, HĐH và đô thị hóa, giai cấp nông dân có xu hướng giảm dần về số lượng và tỷ lệ trong cơ cấu xã hội - giai cấp."
   },
   {
     "id": "q13",
-    "theme": "Phần 3: Ưu thế & Hạn chế của thị trường",
-    "title": "Ưu thế của cơ chế thị trường",
-    "scenario": "Ưu thế thúc đẩy phát triển của cơ chế thị trường bao gồm:",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Chủ thể xây dựng nông thôn mới",
+    "scenario": "Ai là chủ thể của quá trình phát triển, xây dựng nông thôn mới?",
     "options": [
-      "Tự động bảo đảm sự bình đẳng thu nhập tuyệt đối giữa mọi người",
-      "Triệt tiêu các rủi ro khủng hoảng và ô nhiễm môi trường",
-      "Tạo động lực đổi mới công nghệ, nâng cao năng suất, giảm chi phí và huy động nguồn lực",
-      "Xóa bỏ hoàn toàn quy luật giá trị và quy luật cung cầu"
+      "Đội ngũ doanh nhân",
+      "Giai cấp nông dân",
+      "Đội ngũ trí thức",
+      "Thanh niên"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "keywords": [
-      "đổi mới công nghệ",
-      "nâng cao năng suất",
-      "giảm chi phí",
-      "C"
+      "giai cấp nông dân"
     ],
-    "explanation": "Thị trường tạo động lực mạnh mẽ cho đổi mới kỹ thuật, tăng năng suất, giảm chi phí và phân bổ linh hoạt các nguồn lực xã hội."
+    "explanation": "Giai cấp nông dân là chủ thể của quá trình phát triển, xây dựng nông thôn mới gắn với xây dựng các cơ sở công nghiệp, dịch vụ và phát triển đô thị theo quy hoạch."
   },
   {
     "id": "q14",
-    "theme": "Phần 3: Ưu thế & Hạn chế của thị trường",
-    "title": "Khuyết tật của cơ chế thị trường",
-    "scenario": "Đâu là những khuyết tật, mặt trái vốn có của cơ chế thị trường được nhắc tới trong bài thuyết trình?",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Lực lượng lao động sáng tạo đặc biệt quan trọng",
+    "scenario": "Lực lượng nào được xác định là \"lực lượng lao động sáng tạo đặc biệt quan trọng\" trong sự nghiệp CNH, HĐH và hội nhập, xây dựng kinh tế tri thức?",
     "options": [
-      "Tự động duy trì công bằng xã hội và bảo vệ tài nguyên",
-      "Cạnh tranh không lành mạnh, phân hóa giàu nghèo và tác động tiêu cực đến môi trường",
-      "Làm giảm năng lực sản xuất và kìm hãm đổi mới công nghệ",
-      "Luôn phân bổ nguồn lực đồng đều cho mọi tầng lớp nhân dân"
+      "Giai cấp công nhân",
+      "Giai cấp nông dân",
+      "Đội ngũ trí thức",
+      "Đội ngũ doanh nhân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "keywords": [
-      "cạnh tranh không lành mạnh",
-      "phân hóa giàu nghèo",
-      "môi trường",
-      "B"
+      "đội ngũ trí thức"
     ],
-    "explanation": "Mặt trái của thị trường gồm: cạnh tranh không lành mạnh, phân hóa giàu nghèo, cạn kiệt tài nguyên và suy thoái môi trường."
+    "explanation": "Đội ngũ trí thức là lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình đẩy mạnh CNH, HĐH đất nước, hội nhập quốc tế và xây dựng kinh tế tri thức."
   },
   {
     "id": "q15",
-    "theme": "Phần 3: Ưu thế & Hạn chế của thị trường",
-    "title": "Sự cần thiết của quản lý Nhà nước",
-    "scenario": "Vì sao không thể để kinh tế thị trường tự do điều tiết hoàn toàn mà cần có sự quản lý của Nhà nước?",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Ý nghĩa xây dựng đội ngũ trí thức vững mạnh",
+    "scenario": "Theo giáo trình, xây dựng đội ngũ trí thức vững mạnh là trực tiếp:",
     "options": [
-      "Vì thị trường tự do không thể tạo ra bất kỳ sự cạnh tranh nào",
-      "Để phát huy các mặt tích cực và hạn chế, khắc phục những khuyết tật của cơ chế thị trường",
-      "Để triệt tiêu quyền tự chủ sản xuất, kinh doanh của các doanh nghiệp",
-      "Vì cơ chế thị trường hoàn toàn không có khả năng phân bổ nguồn lực"
+      "Tăng số lượng doanh nghiệp",
+      "Nâng tầm trí tuệ của dân tộc, sức mạnh của đất nước",
+      "Giảm số lượng nông dân",
+      "Mở rộng đô thị"
     ],
     "correctIndex": 1,
     "keywords": [
-      "phát huy mặt tích cực",
-      "khắc phục khuyết tật",
-      "B"
+      "nâng tầm trí tuệ của dân tộc"
     ],
-    "explanation": "Nhà nước quản lý để định hướng xã hội chủ nghĩa, phát huy mặt tích cực và khắc phục những thất bại, khuyết tật của cơ chế thị trường."
+    "explanation": "Xây dựng đội ngũ trí thức vững mạnh là trực tiếp nâng tầm trí tuệ của dân tộc, sức mạnh của đất nước, nâng cao năng lực lãnh đạo của Đảng và chất lượng hoạt động của hệ thống chính trị."
   },
   {
     "id": "q16",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Số lượng đặc trưng cơ bản",
-    "scenario": "Mô hình kinh tế thị trường định hướng XHCN ở Việt Nam có bao nhiêu đặc trưng cơ bản theo giáo trình?",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Tầng lớp phát triển nhanh về số lượng và quy mô",
+    "scenario": "Tầng lớp nào \"đang phát triển nhanh cả về số lượng và quy mô với vai trò không ngừng tăng lên\" và được Đảng chủ trương xây dựng thành một đội ngũ vững mạnh?",
     "options": [
-      "3 đặc trưng",
-      "4 đặc trưng",
-      "5 đặc trưng",
-      "6 đặc trưng"
+      "Đội ngũ doanh nhân",
+      "Giai cấp nông dân",
+      "Đội ngũ thanh niên",
+      "Phụ nữ"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "keywords": [
-      "5 đặc trưng",
-      "C"
+      "đội ngũ doanh nhân"
     ],
-    "explanation": "Mô hình có 5 đặc trưng: Về mục tiêu; Về quan hệ sở hữu và thành phần kinh tế; Về quan hệ quản lý; Về quan hệ phân phối; Về gắn tăng trưởng kinh tế với tiến bộ, công bằng xã hội."
+    "explanation": "Đội ngũ doanh nhân Việt Nam là tầng lớp xã hội đặc biệt, đang phát triển nhanh cả về số lượng và quy mô với vai trò không ngừng tăng lên trong nền kinh tế."
   },
   {
     "id": "q17",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Đặc trưng về mục tiêu phát triển",
-    "scenario": "Về mục tiêu, kinh tế thị trường định hướng XHCN ở Việt Nam hướng tới:",
+    "theme": "Phần 2: Các giai cấp, tầng lớp cơ bản",
+    "title": "Vị trí, vai trò của đội ngũ thanh niên",
+    "scenario": "Đội ngũ thanh niên được xác định là:",
     "options": [
-      "Tăng trưởng GDP bằng mọi giá mà không cần quan tâm đến môi trường",
-      "Tối đa hóa lợi nhuận cho các nhà đầu tư nước ngoài",
-      "Phát triển lực lượng sản xuất, xây dựng cơ sở vật chất – kỹ thuật của CNXH, nâng cao đời sống nhân dân",
-      "Xóa bỏ cơ chế cạnh tranh và thị trường hàng hóa"
+      "Lực lượng nòng cốt của liên minh",
+      "Rường cột của nước nhà, chủ nhân tương lai của đất nước, lực lượng xung kích trong xây dựng và bảo vệ Tổ quốc",
+      "Giai cấp lãnh đạo cách mạng",
+      "Chủ thể xây dựng nông thôn mới"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "keywords": [
-      "phát triển lực lượng sản xuất",
-      "nâng cao đời sống nhân dân",
-      "C"
+      "rường cột của nước nhà",
+      "chủ nhân tương lai"
     ],
-    "explanation": "Mục tiêu là phát triển lực lượng sản xuất, xây dựng cơ sở vật chất - kỹ thuật của CNXH, thực hiện dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+    "explanation": "Thanh niên là rường cột của nước nhà, chủ nhân tương lai của đất nước, là lực lượng xung kích trong xây dựng và bảo vệ Tổ quốc."
   },
   {
     "id": "q18",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Mối quan hệ mục tiêu kinh tế - xã hội",
-    "scenario": "Quan điểm nào sau đây phản ánh đúng đặc trưng về mục tiêu phát triển kinh tế ở Việt Nam?",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Các mặt nội dung của liên minh",
+    "scenario": "Nội dung của liên minh giai cấp, tầng lớp ở Việt Nam gồm những mặt nào?",
     "options": [
-      "Tăng trưởng kinh tế là mục tiêu duy nhất và tối cao",
-      "Tăng trưởng kinh tế phải đi cùng nâng cao chất lượng cuộc sống, thực hiện tiến bộ và công bằng xã hội",
-      "Chỉ tập trung thực hiện công bằng xã hội sau khi nền kinh tế đã phát triển tuyệt đối",
-      "Hy sinh an sinh xã hội để dồn toàn bộ nguồn lực cho lợi nhuận doanh nghiệp"
+      "Kinh tế, quân sự, ngoại giao",
+      "Kinh tế, chính trị, văn hóa - xã hội",
+      "Chính trị, giáo dục, y tế",
+      "Kinh tế, tôn giáo, dân tộc"
     ],
     "correctIndex": 1,
     "keywords": [
-      "chất lượng cuộc sống",
-      "tiến bộ và công bằng xã hội",
-      "B"
+      "kinh tế, chính trị, văn hóa - xã hội"
     ],
-    "explanation": "Tăng trưởng kinh tế phải gắn liền với nâng cao đời sống nhân dân, không hy sinh tiến bộ và công bằng xã hội để chạy theo tăng trưởng đơn thuần."
+    "explanation": "Liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH ở Việt Nam được thể hiện toàn diện trên 3 nội dung cơ bản: kinh tế, chính trị và văn hóa - xã hội."
   },
   {
     "id": "q19",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Vai trò của kinh tế nhà nước",
-    "scenario": "Trong nền kinh tế thị trường định hướng XHCN ở Việt Nam, thành phần kinh tế nào giữ vai trò chủ đạo?",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Nội dung cơ bản quyết định nhất của liên minh",
+    "scenario": "Nội dung nào là \"nội dung cơ bản quyết định nhất\", là cơ sở vật chất - kỹ thuật của liên minh?",
     "options": [
-      "Kinh tế tư nhân",
-      "Kinh tế có vốn đầu tư nước ngoài",
-      "Kinh tế nhà nước",
-      "Kinh tế tập thể"
+      "Nội dung chính trị",
+      "Nội dung văn hóa - xã hội",
+      "Nội dung kinh tế",
+      "Nội dung quốc phòng"
     ],
     "correctIndex": 2,
     "keywords": [
-      "kinh tế nhà nước",
-      "vai trò chủ đạo",
-      "C"
+      "nội dung kinh tế"
     ],
-    "explanation": "Kinh tế nhà nước giữ vai trò chủ đạo, nắm giữ các ngành then chốt để định hướng và điều tiết vĩ mô nền kinh tế."
+    "explanation": "Nội dung kinh tế là nội dung cơ bản quyết định nhất, là cơ sở vật chất - kỹ thuật của liên minh trong thời kỳ quá độ lên chủ nghĩa xã hội."
   },
   {
     "id": "q20",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Vị trí của kinh tế tư nhân",
-    "scenario": "Kinh tế tư nhân được xác định có vị trí như thế nào trong nền kinh tế thị trường định hướng XHCN?",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Mục tiêu của liên minh về kinh tế",
+    "scenario": "Mục tiêu của liên minh trên lĩnh vực kinh tế là:",
     "options": [
-      "Giữ vai trò chủ đạo tuyệt đối",
-      "Là một động lực quan trọng của nền kinh tế",
-      "Chỉ là thành phần kinh tế phụ trợ tạm thời",
-      "Không được phép cạnh tranh với kinh tế nhà nước"
+      "Bảo vệ vững chắc chế độ chính trị",
+      "Thỏa mãn các nhu cầu, lợi ích kinh tế của các giai cấp, tầng lớp; xây dựng cơ sở vật chất - kỹ thuật cho CNXH",
+      "Xây dựng nền văn hóa tiên tiến",
+      "Chống \"diễn biến hòa bình\""
     ],
     "correctIndex": 1,
     "keywords": [
-      "động lực quan trọng",
-      "B"
+      "nhu cầu, lợi ích kinh tế",
+      "cơ sở vật chất - kỹ thuật"
     ],
-    "explanation": "Nghị quyết của Đảng khẳng định kinh tế tư nhân là một động lực quan trọng của nền kinh tế thị trường định hướng XHCN."
+    "explanation": "Liên minh kinh tế nhằm thỏa mãn các nhu cầu, lợi ích kinh tế thiết thân của giai cấp công nhân, nông dân, trí thức và các tầng lớp khác, đồng thời tạo cơ sở vật chất - kỹ thuật cần thiết cho CNXH."
   },
   {
     "id": "q21",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Mối quan hệ giữa các thành phần kinh tế",
-    "scenario": "Mối quan hệ giữa các thành phần kinh tế trong nền kinh tế thị trường định hướng XHCN ở Việt Nam là:",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Yêu cầu của liên minh về kinh tế",
+    "scenario": "Việc nào sau đây KHÔNG thuộc những yêu cầu của liên minh về kinh tế?",
     "options": [
-      "Khép kín, đối kháng và triệt tiêu lẫn nhau",
-      "Bình đẳng, hợp tác và cạnh tranh theo pháp luật",
-      "Kinh tế nhà nước chèn ép và độc quyền trên mọi lĩnh vực",
-      "Kinh tế tư nhân kiểm soát toàn bộ chính sách nhà nước"
+      "Xác định đúng tiềm lực kinh tế và nhu cầu kinh tế của từng giai cấp, tầng lớp",
+      "Xác định cơ cấu kinh tế hợp lý",
+      "Xây dựng Nhà nước pháp quyền XHCN",
+      "Nâng cao hiệu quả chuyển giao khoa học, kỹ thuật mới vào sản xuất"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "keywords": [
-      "bình đẳng",
-      "hợp tác",
-      "cạnh tranh theo pháp luật",
-      "B"
+      "nhà nước pháp quyền xhcn"
     ],
-    "explanation": "Các thành phần kinh tế bình đẳng trước pháp luật, cùng hợp tác và cạnh tranh lành mạnh để cùng phát triển."
+    "explanation": "Xây dựng Nhà nước pháp quyền XHCN thuộc nội dung chính trị của liên minh giai cấp, tầng lớp, không thuộc yêu cầu về mặt kinh tế."
   },
   {
     "id": "q22",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Công cụ quản lý của Nhà nước",
-    "scenario": "Về quan hệ quản lý, Nhà nước pháp quyền XHCN quản lý nền kinh tế thông qua các công cụ chủ yếu nào?",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Mục tiêu của liên minh về chính trị",
+    "scenario": "Mục tiêu của liên minh về chính trị là:",
     "options": [
-      "Mệnh lệnh hành chính mang tính áp đặt chủ quan và trực tiếp",
-      "Chỉ dùng các công cụ viện trợ phi chính phủ",
-      "Pháp luật, chiến lược, quy hoạch, kế hoạch và các công cụ chính sách",
-      "Bằng cách định giá trực tiếp cho tất cả các loại hàng hóa trên thị trường"
+      "Bảo vệ vững chắc chế độ chính trị, giữ vững độc lập dân tộc và định hướng đi lên CNXH",
+      "Thỏa mãn nhu cầu kinh tế của nhân dân",
+      "Xây dựng con người phát triển toàn diện",
+      "Nâng cao chất lượng nguồn nhân lực"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "keywords": [
-      "pháp luật",
-      "chiến lược",
-      "quy hoạch",
-      "kế hoạch",
-      "chính sách",
-      "C"
+      "bảo vệ vững chắc chế độ chính trị",
+      "độc lập dân tộc"
     ],
-    "explanation": "Nhà nước quản lý nền kinh tế bằng pháp luật, chiến lược, quy hoạch, kế hoạch và các công cụ chính sách kinh tế vĩ mô."
+    "explanation": "Liên minh về chính trị nhằm tạo cơ sở chính trị - xã hội vững chắc cho khối đại đoàn kết toàn dân, bảo vệ vững chắc chế độ chính trị, giữ vững độc lập dân tộc và định hướng đi lên CNXH."
   },
   {
     "id": "q23",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Vai trò của thị trường trong quan hệ quản lý",
-    "scenario": "Trong nền kinh tế thị trường định hướng XHCN, thị trường đóng vai trò gì trong quản lý nền kinh tế?",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Lập trường chính trị - tư tưởng của liên minh",
+    "scenario": "Nội dung chính trị của liên minh ở nước ta thể hiện ở việc giữ vững lập trường chính trị - tư tưởng của:",
     "options": [
-      "Không có vai trò gì ngoài việc mua bán nhỏ lẻ",
-      "Hình thành giá cả, điều tiết sản xuất và phân bổ nguồn lực",
-      "Thay thế hoàn toàn hệ thống pháp luật của Nhà nước",
-      "Tự động thiết lập các kế hoạch phát triển kinh tế vĩ mô"
+      "Giai cấp nông dân",
+      "Đội ngũ trí thức",
+      "Giai cấp công nhân",
+      "Đội ngũ doanh nhân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "keywords": [
-      "hình thành giá cả",
-      "điều tiết sản xuất",
-      "phân bổ nguồn lực",
-      "B"
+      "giai cấp công nhân"
     ],
-    "explanation": "Thị trường đóng vai trò trực tiếp xác định giá cả, điều tiết sản xuất - lưu thông và phân bổ các nguồn lực hiệu quả."
+    "explanation": "Liên minh chính trị ở nước ta thể hiện ở việc giữ vững lập trường chính trị - tư tưởng của giai cấp công nhân, đồng thời giữ vững vai trò lãnh đạo của Đảng Cộng sản Việt Nam."
   },
   {
     "id": "q24",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Hình thức phân phối chủ yếu",
-    "scenario": "Trong nền kinh tế thị trường định hướng XHCN ở Việt Nam, hình thức phân phối nào giữ vai trò chủ yếu?",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Yêu cầu thuộc liên minh về chính trị",
+    "scenario": "Yêu cầu nào sau đây thuộc liên minh về chính trị?",
     "options": [
-      "Phân phối bình quân cào bằng cho mọi thành viên",
-      "Phân phối theo kết quả lao động và hiệu quả kinh tế",
-      "Phân phối hoàn toàn theo mức độ đóng góp vốn",
-      "Phân phối chỉ dựa vào trợ cấp xã hội của Nhà nước"
+      "Khắc phục khoảng cách giàu nghèo giữa các giai tầng",
+      "Đảm bảo sự lãnh đạo của Đảng Cộng sản trong khối liên minh",
+      "Xác định cơ cấu kinh tế hợp lý",
+      "Nâng cao chất lượng nguồn nhân lực"
     ],
     "correctIndex": 1,
     "keywords": [
-      "kết quả lao động",
-      "hiệu quả kinh tế",
-      "B"
+      "lãnh đạo của đảng cộng sản"
     ],
-    "explanation": "Phân phối theo kết quả lao động và hiệu quả kinh tế là hình thức phân phối chủ yếu và giữ vai trò cốt lõi."
+    "explanation": "Đảm bảo sự lãnh đạo của Đảng Cộng sản Việt Nam đối với khối liên minh và toàn xã hội là yêu cầu cốt lõi trong nội dung chính trị của liên minh."
   },
   {
     "id": "q25",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Các hình thức phân phối kết hợp",
-    "scenario": "Ngoài phân phối theo lao động và hiệu quả kinh tế, nền kinh tế Việt Nam còn thực hiện những hình thức phân phối nào?",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Mục tiêu liên minh về văn hóa - xã hội",
+    "scenario": "Mục tiêu của liên minh về văn hóa - xã hội là xây dựng nền văn hóa và con người Việt Nam phát triển toàn diện, hướng tới:",
     "options": [
-      "Phân phối theo mức đóng góp vốn, các nguồn lực khác và qua an sinh, phúc lợi xã hội",
-      "Phân phối theo cấp bậc chức vụ hành chính",
-      "Phân phối theo nguồn gốc xuất thân gia đình",
-      "Phân phối độc quyền cho các chủ sở hữu đất đai"
+      "Giàu - mạnh - văn minh",
+      "Chân - thiện - mỹ",
+      "Dân chủ - công bằng",
+      "Đoàn kết - thống nhất"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "keywords": [
-      "đóng góp vốn",
-      "nguồn lực khác",
-      "an sinh phúc lợi",
-      "A"
+      "chân - thiện - mỹ"
     ],
-    "explanation": "Bên cạnh phân phối theo lao động, còn có phân phối theo mức đóng góp vốn, các nguồn lực khác và qua hệ thống an sinh xã hội."
+    "explanation": "Liên minh về văn hóa - xã hội hướng tới xây dựng nền văn hóa và con người Việt Nam phát triển toàn diện, hướng đến chân - thiện - mỹ, thấm nhuần tinh thần dân tộc, nhân văn, dân chủ và khoa học."
   },
   {
     "id": "q26",
-    "theme": "Phần 4: Năm đặc trưng cơ bản",
-    "title": "Thời điểm thực hiện tiến bộ và công bằng xã hội",
-    "scenario": "Việc kết hợp giữa tăng trưởng kinh tế với tiến bộ và công bằng xã hội cần được thực hiện vào thời điểm nào?",
+    "theme": "Phần 3: Nội dung liên minh giai cấp, tầng lớp",
+    "title": "Gắn tăng trưởng kinh tế với văn hóa - xã hội",
+    "scenario": "Liên minh về văn hóa - xã hội đòi hỏi phải gắn tăng trưởng kinh tế với:",
     "options": [
-      "Chỉ sau khi nền kinh tế đã hoàn thành công nghiệp hóa",
-      "Khi nền kinh tế xảy ra khủng hoảng suy thoái",
-      "Ngay trong từng bước, từng chính sách phát triển",
-      "Chỉ thực hiện khi có nguồn tài trợ từ các tổ chức quốc tế"
+      "Mở rộng đô thị",
+      "Tăng số lượng doanh nghiệp",
+      "Phát triển văn hóa, phát triển, xây dựng con người và thực hiện tiến bộ, công bằng xã hội",
+      "Phát triển công nghiệp quốc phòng"
     ],
     "correctIndex": 2,
     "keywords": [
-      "ngay trong từng bước",
-      "từng chính sách phát triển",
-      "C"
+      "phát triển văn hóa",
+      "tiến bộ, công bằng xã hội"
     ],
-    "explanation": "Tiến bộ và công bằng xã hội không phải đợi kinh tế phát triển cao mới làm, mà phải được thực hiện ngay trong từng bước và từng chính sách."
+    "explanation": "Nội dung văn hóa - xã hội của liên minh đòi hỏi phải gắn tăng trưởng kinh tế với phát triển văn hóa, phát triển, xây dựng con người và thực hiện tiến bộ, công bằng xã hội."
   },
   {
     "id": "q27",
-    "theme": "Phần 5: Thành tựu & Hạn chế",
-    "title": "Thành tựu cốt lõi của mô hình",
-    "scenario": "Đâu là một trong những thành tựu nổi bật của việc phát triển kinh tế thị trường định hướng XHCN ở Việt Nam từ sau Đổi mới?",
+    "theme": "Phần 4: Phương hướng xây dựng & liên minh",
+    "title": "Số lượng phương hướng cơ bản",
+    "scenario": "Có bao nhiêu phương hướng cơ bản để xây dựng cơ cấu xã hội - giai cấp và tăng cường liên minh giai cấp, tầng lớp ở Việt Nam?",
     "options": [
-      "Triệt tiêu hoàn toàn sự chênh lệch giàu nghèo trong xã hội",
-      "Thúc đẩy tăng trưởng kinh tế, mở rộng hội nhập quốc tế và cải thiện đời sống nhân dân",
-      "Đưa năng suất lao động vượt qua tất cả các nước phát triển",
-      "Xóa bỏ hoàn toàn các tác động tiêu cực của quá trình đô thị hóa đối với môi trường"
-    ],
-    "correctIndex": 1,
-    "keywords": [
-      "tăng trưởng kinh tế",
-      "hội nhập quốc tế",
-      "cải thiện đời sống",
-      "B"
-    ],
-    "explanation": "Thành tựu nổi bật: kinh tế tăng trưởng khá cao và liên tục, hội nhập sâu rộng, đời sống vật chất và tinh thần của nhân dân được nâng lên rõ rệt."
-  },
-  {
-    "id": "q28",
-    "theme": "Phần 5: Thành tựu & Hạn chế",
-    "title": "Đánh giá chỉ tiêu tăng trưởng GDP",
-    "scenario": "Theo lưu ý về mặt lý thuyết trong bài thuyết trình, khi đánh giá chỉ tiêu tăng trưởng GDP, cần nhận thức như thế nào?",
-    "options": [
-      "GDP tăng đồng nghĩa với việc toàn bộ xã hội đã đạt được công bằng toàn diện",
-      "GDP là thước đo duy nhất và tuyệt đối để khẳng định sự ưu việt của mô hình kinh tế",
-      "GDP chịu tác động bởi nhiều yếu tố, không thể xem là bằng chứng duy nhất về hiệu quả mô hình kinh tế",
-      "GDP hoàn toàn không có ý nghĩa gì đối với việc đánh giá nền kinh tế"
+      "3",
+      "4",
+      "5",
+      "6"
     ],
     "correctIndex": 2,
     "keywords": [
-      "chịu tác động bởi nhiều yếu tố",
-      "không thể xem là bằng chứng duy nhất",
-      "C"
+      "5 phương hướng",
+      "năm"
     ],
-    "explanation": "Tăng trưởng GDP chịu ảnh hưởng của nhiều yếu tố vĩ mô và quốc tế; cần kết hợp nhiều chỉ số an sinh, môi trường và phát triển con người."
+    "explanation": "Giáo trình nêu rõ 5 phương hướng cơ bản để xây dựng cơ cấu xã hội - giai cấp và tăng cường liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH ở Việt Nam."
   },
   {
-    "id": "q29",
-    "theme": "Phần 5: Thành tựu & Hạn chế",
-    "title": "Những hạn chế và thách thức",
-    "scenario": "Đâu là những hạn chế, thách thức lớn đặt ra trong quá trình phát triển kinh tế thị trường định hướng XHCN ở nước ta?",
+    "id": "q28",
+    "theme": "Phần 4: Phương hướng xây dựng & liên minh",
+    "title": "Phương hướng cơ bản thứ nhất",
+    "scenario": "Phương hướng thứ nhất là:",
     "options": [
-      "Sự suy giảm của kinh tế tư nhân và thiếu vắng cạnh tranh",
-      "Chênh lệch thu nhập giữa các nhóm dân cư, chất lượng nguồn nhân lực và áp lực môi trường",
-      "Sự can thiệp quá mức của thị trường vào các chính sách an sinh xã hội",
-      "Việc người lao động không được hưởng tiền lương theo kết quả làm việc"
-    ],
-    "correctIndex": 1,
-    "keywords": [
-      "chênh lệch thu nhập",
-      "chất lượng nguồn nhân lực",
-      "áp lực môi trường",
-      "B"
-    ],
-    "explanation": "Thách thức: phân hóa giàu nghèo còn lớn, chất lượng nguồn nhân lực và năng suất chưa cao, ô nhiễm môi trường và biến đổi khí hậu gia tăng."
-  },
-  {
-    "id": "q30",
-    "theme": "Phần 5: Thành tựu & Hạn chế",
-    "title": "Kết luận bản chất mô hình KTTT định hướng XHCN",
-    "scenario": "Kết luận chung về bản chất của mô hình kinh tế thị trường định hướng XHCN ở Việt Nam là:",
-    "options": [
-      "Vừa vận hành theo những quy luật thị trường, vừa hướng đến mục tiêu phát triển vì con người và xã hội",
-      "Vận hành hoàn toàn theo mô hình kinh tế chỉ huy truyền thống",
-      "Tách rời hoàn toàn vai trò của Nhà nước để thả nổi theo kinh tế thị trường tư bản",
-      "Chỉ chú trọng phát triển kinh tế thuần túy mà không cần xây dựng cơ sở vật chất của CNXH"
+      "Đẩy mạnh CNH, HĐH; giải quyết tốt mối quan hệ giữa tăng trưởng kinh tế với đảm bảo tiến bộ, công bằng xã hội",
+      "Đổi mới hoạt động của Đảng, Nhà nước, Mặt trận Tổ quốc",
+      "Tạo sự đồng thuận và phát huy tinh thần đoàn kết",
+      "Hoàn thiện thể chế kinh tế thị trường định hướng XHCN"
     ],
     "correctIndex": 0,
     "keywords": [
-      "quy luật thị trường",
-      "vì con người và xã hội",
-      "A"
+      "đẩy mạnh cnh, hđh",
+      "tiến bộ, công bằng xã hội"
     ],
-    "explanation": "KTTT định hướng XHCN là mô hình kinh tế vừa tuân theo các quy luật thị trường khách quan, vừa hướng tới mục tiêu phát triển vì con người và tiến bộ xã hội."
+    "explanation": "Phương hướng thứ nhất (Một là): Đẩy mạnh CNH, HĐH; giải quyết tốt mối quan hệ giữa tăng trưởng kinh tế với đảm bảo tiến bộ, công bằng xã hội tạo môi trường và điều kiện thúc đẩy biến đổi cơ cấu xã hội - giai cấp theo hướng tích cực."
+  },
+  {
+    "id": "q29",
+    "theme": "Phần 4: Phương hướng xây dựng & liên minh",
+    "title": "Phương hướng đồng thuận & đoàn kết",
+    "scenario": "\"Tạo sự đồng thuận và phát huy tinh thần đoàn kết thống nhất giữa các lực lượng trong khối liên minh và toàn xã hội\" là phương hướng thứ mấy?",
+    "options": [
+      "Thứ nhất",
+      "Thứ hai",
+      "Thứ ba",
+      "Thứ năm"
+    ],
+    "correctIndex": 2,
+    "keywords": [
+      "thứ ba"
+    ],
+    "explanation": "Đây là phương hướng thứ ba (Ba là) trong 5 phương hướng cơ bản xây dựng cơ cấu xã hội - giai cấp và tăng cường liên minh giai cấp, tầng lớp ở Việt Nam."
+  },
+  {
+    "id": "q30",
+    "theme": "Phần 4: Phương hướng xây dựng & liên minh",
+    "title": "Tổ chức phối hợp trong phương hướng thứ năm",
+    "scenario": "Theo giáo trình, trong phương hướng \"Năm là\", tổ chức nào cần thường xuyên giữ mối liên hệ và phối hợp chặt chẽ với Công đoàn, Hội Nông dân, Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam?",
+    "options": [
+      "Quốc hội",
+      "Mặt trận Tổ quốc Việt Nam",
+      "Chính phủ",
+      "Tòa án nhân dân"
+    ],
+    "correctIndex": 1,
+    "keywords": [
+      "mặt trận tổ quốc việt nam"
+    ],
+    "explanation": "Trong phương hướng thứ năm (Năm là), Mặt trận Tổ quốc Việt Nam cần thường xuyên giữ mối liên hệ và phối hợp chặt chẽ với Tổng Liên đoàn Lao động (Công đoàn), Hội Nông dân, Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam và các tổ chức thành viên khác."
   }
 ]

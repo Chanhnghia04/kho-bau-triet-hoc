@@ -712,31 +712,67 @@ function updateNetworkUI(netInfo) {
   Object.assign(networkState, netInfo);
 
   // Update Tunnel pill in navbar
+  const isCloud = Boolean(
+    networkState.isCloudHosted ||
+    (networkState.onlineUrl && networkState.onlineUrl.includes('onrender.com'))
+  );
+  networkState.isCloudHosted = isCloud;
+
   if (tunnelStatusText && tunnelDot) {
     const tState = netInfo.tunnelState || {};
-    if (tState.status === 'online' && netInfo.onlineUrl) {
+    if (isCloud) {
+      tunnelStatusText.textContent = 'BẬT (4G / CLOUD)';
+      tunnelStatusText.className = 'stat-val highlight-green';
+      tunnelStatusText.style.color = '';
+      tunnelDot.className = 'tunnel-pulse-dot online';
+      if (btnToggleTunnel) {
+        btnToggleTunnel.style.cursor = 'default';
+        btnToggleTunnel.title = `Đang chạy trực tuyến trên Render Cloud (${netInfo.onlineUrl}). Luôn hỗ trợ 4G/5G và mọi Wi-Fi.`;
+      }
+    } else if (tState.status === 'online' && netInfo.onlineUrl) {
       tunnelStatusText.textContent = 'BẬT (4G)';
       tunnelStatusText.className = 'stat-val highlight-green';
+      tunnelStatusText.style.color = '';
       tunnelDot.className = 'tunnel-pulse-dot online';
-      if (btnToggleTunnel) btnToggleTunnel.title = `4G đang hoạt động: ${netInfo.onlineUrl}. Bấm để chuyển về Wi-Fi cục bộ.`;
+      if (btnToggleTunnel) {
+        btnToggleTunnel.style.cursor = 'pointer';
+        btnToggleTunnel.title = `4G đang hoạt động: ${netInfo.onlineUrl}. Bấm để chuyển về Wi-Fi cục bộ.`;
+      }
     } else if (tState.status === 'connecting') {
       tunnelStatusText.textContent = 'ĐANG KẾT NỐI...';
       tunnelStatusText.className = 'stat-val highlight-gold';
+      tunnelStatusText.style.color = '';
       tunnelDot.className = 'tunnel-pulse-dot connecting';
-      if (btnToggleTunnel) btnToggleTunnel.title = 'Đang kết nối Cloudflare Tunnel...';
+      if (btnToggleTunnel) {
+        btnToggleTunnel.style.cursor = 'pointer';
+        btnToggleTunnel.title = 'Đang kết nối Cloudflare Tunnel...';
+      }
     } else {
       tunnelStatusText.textContent = 'TẮT (WI-FI)';
       tunnelStatusText.className = 'stat-val';
       tunnelStatusText.style.color = '#94a3b8';
       tunnelDot.className = 'tunnel-pulse-dot offline';
-      if (btnToggleTunnel) btnToggleTunnel.title = 'Chế độ 4G đang tắt. Bấm để bật kết nối Internet từ xa.';
+      if (btnToggleTunnel) {
+        btnToggleTunnel.style.cursor = 'pointer';
+        btnToggleTunnel.title = 'Chế độ 4G đang tắt. Bấm để bật kết nối Internet từ xa.';
+      }
     }
+  }
+
+  // Hide LAN tab when running on Render Cloud (always Online 4G/Global)
+  if (tabQrLan) {
+    tabQrLan.style.display = isCloud ? 'none' : '';
+  }
+  if (isCloud) {
+    selectedQrTab = 'online';
   }
 
   // Update mobile link pill
   const adminMob = document.getElementById('admin-mobile-url');
   if (adminMob) {
-    adminMob.textContent = netInfo.activeUrl || netInfo.mobileUrl || netInfo.lanUrl;
+    const activeLink = netInfo.activeUrl || netInfo.mobileUrl || netInfo.lanUrl;
+    adminMob.textContent = activeLink;
+    adminMob.title = activeLink || '';
   }
 
   // Auto-select online tab if online is active
@@ -810,9 +846,15 @@ socket.on('network_mode_changed', (netInfo) => {
 // Toggle Tunnel on click
 if (btnToggleTunnel) {
   btnToggleTunnel.addEventListener('click', () => {
+    if (networkState.isCloudHosted) {
+      // On Render Cloud, 4G/Online is always active — do not get stuck on "ĐANG ĐỔI..."
+      updateNetworkUI(networkState);
+      return;
+    }
     if (tunnelStatusText) {
       tunnelStatusText.textContent = 'ĐANG ĐỔI...';
       tunnelStatusText.className = 'stat-val highlight-gold';
+      tunnelStatusText.style.color = '';
     }
     if (tunnelDot) tunnelDot.className = 'tunnel-pulse-dot connecting';
     socket.emit('admin_toggle_tunnel');

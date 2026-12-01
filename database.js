@@ -3,11 +3,11 @@ const path = require('path');
 
 const STORE_PATH = path.join(__dirname, 'data', 'store.json');
 
-// Initial default treasures across 6 biomes in a 2400x1800 map
+// Initial default treasures across 6 biomes in a 3600x2700 map
 const DEFAULT_TREASURES = [
   {
     "id": "t1",
-    "name": "Rương Khái niệm Kinh tế thị trường",
+    "name": "Rương Đặc điểm biến đổi cơ cấu xã hội",
     "x": 450,
     "y": 380,
     "region": "Đồng Cỏ Tri Thức",
@@ -15,7 +15,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t2",
-    "name": "Rương Các quy luật kinh tế khách quan",
+    "name": "Rương Nhân tố chi phối cơ cấu xã hội",
     "x": 250,
     "y": 250,
     "region": "Đồng Cỏ Tri Thức",
@@ -23,7 +23,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t3",
-    "name": "Rương Cơ chế hình thành giá cả",
+    "name": "Rương Bước ngoặt kinh tế thị trường",
     "x": 820,
     "y": 280,
     "region": "Đồng Cỏ Tri Thức",
@@ -31,7 +31,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t4",
-    "name": "Rương Động lực nâng cao năng suất",
+    "name": "Rương Cơ cấu xã hội trước đổi mới",
     "x": 320,
     "y": 720,
     "region": "Đồng Cỏ Tri Thức",
@@ -39,7 +39,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t5",
-    "name": "Rương Nguồn gốc của kinh tế thị trường",
+    "name": "Rương Đặc điểm thứ hai cơ cấu xã hội",
     "x": 750,
     "y": 850,
     "region": "Đồng Cỏ Tri Thức",
@@ -47,7 +47,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t6",
-    "name": "Rương Khái niệm KTTT định hướng XHCN",
+    "name": "Rương Số lượng giai cấp, tầng lớp",
     "x": 1250,
     "y": 320,
     "region": "Rừng Sâu Đạo Đức",
@@ -55,7 +55,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t7",
-    "name": "Rương Số lý do tất yếu khách quan",
+    "name": "Rương Giai cấp lãnh đạo cách mạng",
     "x": 1520,
     "y": 220,
     "region": "Rừng Sâu Đạo Đức",
@@ -63,7 +63,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t8",
-    "name": "Rương Lý do tất yếu thứ nhất",
+    "name": "Rương Đại diện giai cấp công nhân",
     "x": 1780,
     "y": 350,
     "region": "Rừng Sâu Đạo Đức",
@@ -71,7 +71,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t9",
-    "name": "Rương Điều kiện khách quan ở Việt Nam",
+    "name": "Rương Lực lượng nòng cốt liên minh",
     "x": 1350,
     "y": 680,
     "region": "Rừng Sâu Đạo Đức",
@@ -79,7 +79,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t10",
-    "name": "Rương Cơ chế quản lý trước Đổi mới 1986",
+    "name": "Rương Xu hướng giai cấp công nhân",
     "x": 1680,
     "y": 820,
     "region": "Rừng Sâu Đạo Đức",
@@ -87,7 +87,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t11",
-    "name": "Rương Lý do tất yếu thứ hai",
+    "name": "Rương Vị trí chiến lược nông dân",
     "x": 2150,
     "y": 420,
     "region": "Đền Cổ Bản Ngã",
@@ -95,7 +95,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t12",
-    "name": "Rương Lý do tất yếu thứ ba",
+    "name": "Rương Xu hướng biến đổi nông dân",
     "x": 2450,
     "y": 280,
     "region": "Đền Cổ Bản Ngã",
@@ -103,7 +103,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t13",
-    "name": "Rương Ưu thế của cơ chế thị trường",
+    "name": "Rương Chủ thể xây dựng nông thôn mới",
     "x": 2650,
     "y": 450,
     "region": "Đền Cổ Bản Ngã",
@@ -111,7 +111,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t14",
-    "name": "Rương Khuyết tật của kinh tế thị trường",
+    "name": "Rương Lực lượng lao động sáng tạo",
     "x": 2100,
     "y": 1400,
     "region": "Đền Cổ Bản Ngã (Nam)",
@@ -119,7 +119,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t15",
-    "name": "Rương Sự cần thiết của quản lý Nhà nước",
+    "name": "Rương Xây dựng đội ngũ trí thức",
     "x": 2480,
     "y": 1650,
     "region": "Đền Cổ Bản Ngã (Nam)",
@@ -127,7 +127,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t16",
-    "name": "Rương Số lượng đặc trưng cơ bản",
+    "name": "Rương Tầng lớp phát triển nhanh",
     "x": 2980,
     "y": 520,
     "region": "Tàn Tích Chân Lý",
@@ -135,7 +135,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t17",
-    "name": "Rương Đặc trưng về Mục tiêu",
+    "name": "Rương Vai trò đội ngũ thanh niên",
     "x": 3350,
     "y": 380,
     "region": "Tàn Tích Chân Lý",
@@ -143,7 +143,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t18",
-    "name": "Rương Mối quan hệ giữa tăng trưởng và mục tiêu xã hội",
+    "name": "Rương Các mặt nội dung liên minh",
     "x": 3200,
     "y": 750,
     "region": "Tàn Tích Chân Lý",
@@ -151,7 +151,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t19",
-    "name": "Rương Thành phần kinh tế giữ vai trò chủ đạo",
+    "name": "Rương Nội dung quyết định nhất",
     "x": 2950,
     "y": 1650,
     "region": "Tàn Tích Chân Lý (Nam)",
@@ -159,7 +159,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t20",
-    "name": "Rương Vị trí của kinh tế tư nhân",
+    "name": "Rương Mục tiêu liên minh kinh tế",
     "x": 3380,
     "y": 1950,
     "region": "Tàn Tích Chân Lý (Nam)",
@@ -167,7 +167,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t21",
-    "name": "Rương Quan hệ giữa các thành phần kinh tế",
+    "name": "Rương Yêu cầu liên minh kinh tế",
     "x": 420,
     "y": 1350,
     "region": "Hang Động Tự Do",
@@ -175,7 +175,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t22",
-    "name": "Rương Công cụ quản lý của Nhà nước",
+    "name": "Rương Mục tiêu liên minh chính trị",
     "x": 780,
     "y": 1450,
     "region": "Hang Động Tự Do",
@@ -183,7 +183,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t23",
-    "name": "Rương Vai trò của thị trường trong quan hệ quản lý",
+    "name": "Rương Lập trường chính trị - tư tưởng",
     "x": 520,
     "y": 1850,
     "region": "Hang Động Tự Do",
@@ -191,7 +191,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t24",
-    "name": "Rương Hình thức phân phối chủ yếu",
+    "name": "Rương Yêu cầu liên minh chính trị",
     "x": 280,
     "y": 2200,
     "region": "Hang Động Tự Do",
@@ -199,7 +199,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t25",
-    "name": "Rương Các hình thức phân phối kết hợp",
+    "name": "Rương Mục tiêu văn hóa - xã hội",
     "x": 750,
     "y": 2450,
     "region": "Hang Động Tự Do",
@@ -207,7 +207,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t26",
-    "name": "Rương Thời điểm thực hiện tiến bộ và công bằng xã hội",
+    "name": "Rương Gắn tăng trưởng với xã hội",
     "x": 1450,
     "y": 1350,
     "region": "Hồ Nước Ý Thức",
@@ -215,7 +215,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t27",
-    "name": "Rương Thành tựu cốt lõi của mô hình",
+    "name": "Rương Số lượng phương hướng cơ bản",
     "x": 1720,
     "y": 1550,
     "region": "Hồ Nước Ý Thức",
@@ -223,7 +223,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t28",
-    "name": "Rương Đánh giá chỉ tiêu tăng trưởng GDP",
+    "name": "Rương Phương hướng cơ bản thứ nhất",
     "x": 1320,
     "y": 1850,
     "region": "Hồ Nước Ý Thức",
@@ -231,7 +231,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t29",
-    "name": "Rương Những hạn chế và thách thức thực tế",
+    "name": "Rương Phương hướng đồng thuận đoàn kết",
     "x": 1680,
     "y": 2150,
     "region": "Hồ Nước Ý Thức",
@@ -239,7 +239,7 @@ const DEFAULT_TREASURES = [
   },
   {
     "id": "t30",
-    "name": "Rương Bản chất đúc kết của mô hình",
+    "name": "Rương Phối hợp phương hướng thứ năm",
     "x": 1400,
     "y": 2480,
     "region": "Hồ Nước Ý Thức",

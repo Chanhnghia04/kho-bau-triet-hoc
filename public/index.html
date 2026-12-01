@@ -37,7 +37,8 @@
           <div class="character-controls-col">
             <div class="form-group">
               <label for="player-name-input">Tên Nhà Thám Hiểm:</label>
-              <input type="text" id="player-name-input" maxlength="20" placeholder="Nhập biệt danh..." value="Socrates">
+              <input type="text" id="player-name-input" maxlength="20" placeholder="Nhập tên để bắt đầu..." autocomplete="off">
+              <div id="name-error-msg" style="display:none; color:#f87171; font-size:12px; font-weight:700; margin-top:5px;">⚠️ Vui lòng nhập tên để bắt đầu!</div>
             </div>
 
             <!-- Gender Selector -->
@@ -94,17 +95,13 @@
               <div id="login-qr-spinner" class="qr-mini-spinner">⏳</div>
             </div>
             <div class="mobile-connect-details">
-              <div class="mobile-desc">Dùng <strong>Camera</strong> hoặc <strong>Zalo</strong> quét mã QR (chung Wi-Fi):</div>
-              <div class="mobile-ip-link" id="mobile-ip-display">Đang tìm địa chỉ IP...</div>
+              <div class="mobile-desc">Dùng <strong>Camera</strong> hoặc <strong>Zalo</strong> quét mã QR để vào chơi:</div>
+              <div class="mobile-ip-link" id="mobile-ip-display">Đang tìm địa chỉ...</div>
             </div>
           </div>
         </div>
 
         <button id="btn-start-game" class="btn-primary glow-btn">✨ BẮT ĐẦU PHIÊU LƯU ✨</button>
-        
-        <div class="login-footer">
-          <a href="/admin" target="_blank" class="admin-link">👑 Mở Radar Admin Giám Sát Realtime</a>
-        </div>
       </div>
     </div>
 
@@ -150,7 +147,7 @@
             <span id="hud-score" class="score-number">0</span>
             <div id="hud-afk-badge" class="hud-afk-badge hidden" title="Thời gian còn lại để di chuyển và mở rương tiếp theo">
               <span class="afk-badge-icon">⚡</span>
-              <span id="hud-afk-text">Mở rương: 60s</span>
+              <span id="hud-afk-text">Mở rương: 30s</span>
             </div>
           </div>
         </div>
@@ -459,7 +456,7 @@
 
         <div class="player-qr-body">
           <p class="player-qr-guide">
-            Mở ứng dụng <strong>Camera</strong> hoặc <strong>Zalo</strong> trên điện thoại để quét mã QR bên dưới (kết nối chung mạng Wi-Fi):
+            Mở ứng dụng <strong>Camera</strong> hoặc <strong>Zalo</strong> trên điện thoại để quét mã QR bên dưới:
           </p>
 
           <div class="player-qr-img-box">
@@ -468,7 +465,7 @@
           </div>
 
           <div class="player-qr-link-box">
-            <div class="link-label">ĐƯỜNG DẪN TRỰC TIẾP (CHUNG WI-FI):</div>
+            <div class="link-label" id="player-qr-link-label">ĐƯỜNG DẪN TRỰC TIẾP:</div>
             <div class="link-row">
               <input type="text" id="modal-qr-url-input" readonly value="" />
               <button type="button" id="btn-copy-player-qr" class="btn-primary" style="padding: 8px 16px; font-size: 13px; white-space:nowrap;">📋 Sao chép</button>
@@ -487,6 +484,6 @@
 
   </div>
 
-  <script src="game.js?v=61"></script>
+  <script src="game.js?v=63"></script>
 </body>
 </html>
